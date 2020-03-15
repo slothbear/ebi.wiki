@@ -12,13 +12,17 @@ The image consists of:
 
 Some enchantments have no level (`Silk Touch`), and some contain only one word (`Lure III`).
 
-### the process
+### the process (in Ruby)
 
-```
-chunk = image.strip  # remove leading and trailing whitespace
+```ruby
+chunk = image.strip    # remove leading and trailing whitespace
 pieces = chunk.split(WORD_SPACE)
-if pieces.last == [I II III IV V]
-  level = pieces.last
-  
 
+if %w[I II III IV V].include? pieces.last
+  level = pieces.pop
+  name = pieces.join(" ")
+else
+  level = ""
+  name = pieces.join(" ")
+end
 ```
