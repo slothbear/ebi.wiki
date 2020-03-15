@@ -1,7 +1,7 @@
 The core feature of ebi is recognizing the name and level from the captured image of a book's enchantments.
 
 sample:
-` Depth Strider III  `
+` Depth  Strider  III  `
 
 The image consists of:
 1. whitespace
@@ -27,3 +27,5 @@ else
   name = pieces.join(" ")
 end
 ```
+
+The Java code is more complex, since it must pick apart an image rather than using built-in string functions.
