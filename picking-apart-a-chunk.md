@@ -15,12 +15,13 @@ Some enchantments have no level (`Silk Touch`), and some contain only one word (
 ### the process (in Ruby)
 
 ```ruby
-chunk = image.strip    # remove leading and trailing whitespace
-pieces = chunk.split(WORD_SPACE)
+whole_line = "    Depth  Strider  III"
+chunk = whole_line.strip                     # "Depth  Strider  III"
+pieces = chunk.split(WORD_SPACE).            # ["Depth", "Strider", "III"]
 
 if %w[I II III IV V].include? pieces.last
-  level = pieces.pop
-  name = pieces.join(" ")
+  level = pieces.pop                         # "III"
+  name = pieces.join(" ")                    # "Depth Strider"
 else
   level = ""
   name = pieces.join(" ")
