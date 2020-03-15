@@ -28,4 +28,4 @@ else
 end
 ```
 
-The Java code is more complex, since it must pick apart an image rather than using built-in string functions.
+While the Java code is more complex, it follows the same process. While examining an the image, the code must locate the columns that correspond to whitespace and text.
