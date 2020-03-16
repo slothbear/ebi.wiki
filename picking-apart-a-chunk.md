@@ -29,3 +29,9 @@ end
 ```
 
 While the Java code is more complex, it follows the same process. While examining an the image, the code must locate the columns that correspond to whitespace and text.
+
+Someone mentioned that my variable naming and comments (none) were hard to follow. But... I do a lot of coding like this and I'm using my own "standard terms" so they make sense to me. That someone didn't have a suggestion for names... so instead I'll define my terms.
+
+* the whole thing: a name appropriate to the domain
+* chunk: a smaller part of the thing we're examining
+* piece: a smaller part of a chunk
