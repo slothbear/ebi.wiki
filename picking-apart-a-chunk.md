@@ -15,7 +15,7 @@ Some enchantments have no level (`Silk Touch`), and some contain only one word (
 ### the process (in Ruby)
 
 ```ruby
-whole_line = "    Depth  Strider  III"
+enchantment = "    Depth  Strider  III  "
 chunk = whole_line.strip                     # "Depth  Strider  III"
 pieces = chunk.split(WORD_SPACE).            # ["Depth", "Strider", "III"]
 
