@@ -1,0 +1,1 @@
+* the documentation expansion: include descriptions of each enchantment, version introduced (?), applicable to which tools/items
