@@ -1,7 +1,7 @@
 (outline to be filled in)
 
 Visit a chest
-![dog next to chest](images/chest.png)
+[[images/chest.png]]
 
 Hey, it is full of books. I think the one I want is in there somewhere, or was it another chest?
 ![minecraft double chest, open](images/large_chest.png)
