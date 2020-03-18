@@ -1,15 +1,17 @@
-(outline to be filled in)
-
 Visit a chest
+
 [[/images/chest.png]]
 
 Hey, it is full of books. I think the one I want is in there somewhere, or was it another chest?
+
 ![minecraft double chest, open](images/large_chest.png)
 
 You can hover over each book to see which enchantments it contains. Just do that for each of the 54 books in this chest, and all the other chests that contain 54 books each. And hope that while hovering over each book, you don't accidentally miss the one book you need.
+
 ![enchanted book contents](images/book_popup.png)
 
 Ebi works by automatically hovering over each book and capturing the list of enchantments. How? First the list is chopped up so we can work with one enchantment at a time.
+
 ![single enchantment name, Luck of the Sea III](/images/LOTSIII.png)
 
 That single line is further divided into the enchantment name (e.g. **Luck of the Sea**) and the enchantment level (e.g. **III**). Magic is used to convert the name and level into text. (see technical overview)
