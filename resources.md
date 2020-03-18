@@ -1,4 +1,4 @@
-people, places, and things to thank
+people, places, and things to thank for their contributions to Ebi
 
 Something about ToolkitImage and Image and BufferedImage, we convert something somewhere:
 http://www.java2s.com/Tutorial/Java/0261__2D-Graphics/CreatingaBufferedImagefromanImageobject.htm
