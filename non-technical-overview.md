@@ -4,7 +4,14 @@ Visit a chest
 [[/images/chest.png]]
 
 Hey, it is full of books. I think the one I want is in there somewhere, or was it another chest?
-![minecraft double chest, open](images/large_chest.png)
+<img src="images/large_chest.png"
+alt="Large Chest filled with enchanted books" width="256">
+<img src="images/large_chest.png" alt="another full chest" width="240">
+<img src="images/large_chest.png" alt="another full chest" width="224">
+<img src="images/large_chest.png" alt="another full chest" width="208">
+<img src="images/large_chest.png" alt="another full chest" width="192">
+<img src="images/large_chest.png" alt="another full chest" width="176">
+<img src="images/large_chest.png" alt="another full chest" width="160">
 
 You can hover over each book to see which enchantments it contains. Just do that for each of the 54 books in this chest, and all the other chests that contain 54 books each. And hope that while hovering over each book, you don't accidentally miss the one book you need.
 ![enchanted book contents](images/book_popup.png)
