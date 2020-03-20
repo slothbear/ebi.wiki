@@ -35,3 +35,4 @@ Someone mentioned that my variable naming and comments (none) were hard to follo
 * **the whole thing**: a name appropriate to the domain
 * **chunk**: a smaller part of the thing we're examining
 * **piece**: a smaller part of a chunk
+
