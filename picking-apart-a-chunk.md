@@ -15,17 +15,17 @@ Some enchantments have no level (`Silk Touch`), and some contain only one word (
 ### the process (in Ruby)
 
 ```ruby
-enchantment = "    Depth  Strider  III  "
+enchantment = "    Depth  Strider  III"
 chunk = whole_line.strip                     # "Depth  Strider  III"
-pieces = chunk.split(WORD_SPACE).            # ["Depth", "Strider", "III"]
+pieces = chunk.split(WORD_SPACE)             # ["Depth", "Strider", "III"]
 
 if %w[I II III IV V].include? pieces.last
   level = pieces.pop                         # "III"
-  name = pieces.join(" ")                    # "Depth Strider"
 else
-  level = ""
-  name = pieces.join(" ")
+  level = 0
 end
+
+namePixels = textPixels(pieces)    # 1072 pixels in "Depth Strider"
 ```
 
 While the Java code is more complex, it follows the same process. While examining an the image, the code must locate the columns that correspond to whitespace and text.
@@ -35,4 +35,3 @@ Someone mentioned that my variable naming and comments (none) were hard to follo
 * **the whole thing**: a name appropriate to the domain
 * **chunk**: a smaller part of the thing we're examining
 * **piece**: a smaller part of a chunk
-
