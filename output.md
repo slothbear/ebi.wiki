@@ -4,8 +4,9 @@ It is easy to figure out what to do with all the enchanted books
 you get from fishing. Use Ebi to index them, enchant your gear,
 relax and have a homebrew.
 
-What about all the other Treasure and Junk you reel in? They are
-almost all useful in some way.
+What about all the other Treasure and Junk you reel in? And what
+to do with all the low-level or oft-duplicated enchantments? They
+are almost all useful in some way.
 
 > here list all of the other items and what to do with them
 > starting with...
@@ -26,4 +27,9 @@ source of regular Books.
 fishing rods can be used as fuel in a Furnace, Blast Furnace, or
 Smoker. (are there others?)
 
-* Still no use found for: Saddles, Leather Boots.
+* Saddles: Breed a couple of thousand horses, outfit them
+with saddles.
+
+* Leather Boots: First repair them (via crafting or grindstone),
+then dye them your favorite color. Wear as a fashion accent. Or
+skip the repair, since it is not worth the time for 1 defense point.
