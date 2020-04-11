@@ -4,7 +4,7 @@ It is easy to figure out what to do with all the enchanted books
 you get from fishing. Use Ebi to index them, enchant your gear,
 relax and have a homebrew.
 
-What about all the other Treasure and Junk you reel in? And what
+What about all the other treasure and junk you reel in? And what
 to do with all the low-level or oft-duplicated enchantments? They
 are almost all useful in some way.
 
@@ -12,16 +12,16 @@ are almost all useful in some way.
 > starting with...
 
 * Enchanted bows and fishing rods can be disenchanted in a
-Grindstone. You get XP back in the transaction. Note that the XP
+grindstone. You get XP back in the transaction. Note that the XP
 comes out the back of the grindstone.
 
-* Damaged bows can be used to make Dispensers. Note the Crafting
+* Damaged bows can be used to make dispensers. Note the Crafting
 Table recipe book won't do this automatically. You have to drag
 the sad bow into the table yourself.
 
 * If you have Enchanted Books you do not need (e.g. Lure I), you
-can disenchant them in a Grindstone. You get XP back, plus a nice
-source of regular Books.
+can disenchant them in a grindstone. You get XP back, plus a nice
+source of regular books.
 
 * (Once you've disenchanted and dispensered stuff), bows and
 fishing rods can be used as fuel in a Furnace, Blast Furnace, or
